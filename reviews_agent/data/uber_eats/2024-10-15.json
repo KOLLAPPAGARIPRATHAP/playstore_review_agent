@@ -1,0 +1,27 @@
+[
+  {
+    "user": "User1",
+    "rating": 4,
+    "review": "Great variety of restaurants available"
+  },
+  {
+    "user": "User2",
+    "rating": 2,
+    "review": "Delivery fee is too high for small orders"
+  },
+  {
+    "user": "User3",  
+    "rating": 5,
+    "review": "Love the real-time tracking feature"
+  },
+  {
+    "user": "User4",
+    "rating": 1,
+    "review": "Package was left at the wrong location"
+  },
+  {
+    "user": "User5",
+    "rating": 3,
+    "review": "Food quality was average, expected better"
+  }
+]

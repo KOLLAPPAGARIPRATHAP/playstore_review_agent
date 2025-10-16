@@ -1,0 +1,60 @@
+{
+  "Delivery partner rude": {
+    "source": "seed",
+    "examples": [
+      "Delivery partner was extremely rude",
+      "Delivery guy shouted at me"
+    ]
+  },
+  "Food stale": {
+    "source": "seed",
+    "examples": [
+      "Food was stale",
+      "Food not fresh"
+    ]
+  },
+  "Delivery late": {
+    "source": "seed",
+    "examples": [
+      "Delivery was late",
+      "Order arrived after 45 mins"
+    ]
+  },
+  "Maps not working properly": {
+    "source": "seed",
+    "examples": [
+      "Maps not working",
+      "Delivery guy couldn't find location"
+    ]
+  },
+  "Instamart should be open all night": {
+    "source": "seed",
+    "examples": [
+      "Instamart should be available 24 hours",
+      "Want Instamart at night"
+    ]
+  },
+  "Bring back 10 minute bolt delivery": {
+    "source": "seed",
+    "examples": [
+      "Bring back 10 minute delivery",
+      "Want fast bolt delivery back"
+    ]
+  },
+  "Want 10 Minute Delivery Back": {
+    "desc": "Auto-added",
+    "examples": []
+  },
+  "General Feedback": {
+    "desc": "Auto-added",
+    "examples": []
+  },
+  "Maps/Location Problems": {
+    "desc": "Auto-added",
+    "examples": []
+  },
+  "Instamart / Grocery Requests": {
+    "desc": "Auto-added",
+    "examples": []
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "user": "UserA",
+    "rating": 3,
+    "review": "The restaurant took too long to prepare the order"
+  },
+  {
+    "user": "UserB",
+    "rating": 2,
+    "review": "Wrong item delivered, not what I ordered"
+  },
+  {
+    "user": "UserC",  
+    "rating": 4,
+    "review": "Please add more variety in the menu options"
+  },
+  {
+    "user": "UserD",
+    "rating": 1,
+    "review": "Delivery executive was very unprofessional"
+  },
+  {
+    "user": "UserE",
+    "rating": 5,
+    "review": "Love the new filter options, makes searching easier"
+  },
+  {
+    "user": "UserF",
+    "rating": 2,
+    "review": "Food arrived cold and packaging was damaged"
+  },
+  {
+    "user": "UserG",
+    "rating": 3,
+    "review": "Would appreciate faster delivery times"
+  }
+]
